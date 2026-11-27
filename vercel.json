@@ -1,0 +1,30 @@
+{
+  "framework": "vite",
+  "buildCommand": "pnpm build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/services/web-development",
+      "destination": "/services#digital-experiences",
+      "permanent": true
+    },
+    {
+      "source": "/services/digital-marketing-seo",
+      "destination": "/services#search-visibility",
+      "permanent": true
+    },
+    {
+      "source": "/services/design-branding",
+      "destination": "/services#brand-systems",
+      "permanent": true
+    },
+    {
+      "source": "/services/digital-systems",
+      "destination": "/services#business-automation",
+      "permanent": true
+    },
+    { "source": "/services/:slug", "destination": "/services", "permanent": true }
+  ]
+}
