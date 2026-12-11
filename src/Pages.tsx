@@ -90,6 +90,18 @@ const projects = [
       "A public-facing website that introduces the firm, explains its legal practice areas, and makes it easy for prospective clients to get in touch.",
     tags: ["Website", "Professional Services"],
   },
+
+
+  {
+    name: "Baduz Ltd",
+    url: business.project,
+    domain: "baduz.co.ke",
+    preview: "baduz-live.png",
+    alt: "Live Baduz Ltd homepage with its services and contact information",
+    description:
+      "A public-facing website that introduces the company, explains its services, and makes it easy for prospective clients to get in touch.",
+    tags: ["Website", "Redesign", "Professional Services"],
+  },
 ];
 
 function ProjectShowcase({ detailed = false }: { detailed?: boolean }) {
