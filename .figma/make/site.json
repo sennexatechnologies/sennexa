@@ -1,0 +1,18 @@
+{
+  "title": "Revenue Engineering. Always On. | Sennexa Technologies",
+  "description": "Nairobi-based technology partner for websites, software, business automation, branding and digital growth.",
+  "language": "en",
+  "icons": {
+    "icon": "/assets/sennexa-icon.png"
+  },
+  "openGraph": {
+    "image": "https://sennexa.vercel.app/assets/sennexa-social.jpg"
+  },
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
